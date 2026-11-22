@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi, I'm Aanya Gupta 👋
 
-<!--
-**Aanya-akf/Aanya-akf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year Computer Science Engineering student
+💻 Learning Python, C++ and software development
+🚀 Interested in building projects, exploring AI and participating in hackathons.
 
-Here are some ideas to get you started:
+Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python programming
+
+C++ and Data Structures & Algorithms
+
+Git and GitHub
+
+AI and software development fundamentals
+
+Projects
+
+Lecture AI — Audio Processing Module: Developed and tested a Python module for audio information extraction, audio conversion using FFmpeg, and transcription using OpenAI Whisper.
+
+Goals
+
+Build practical projects and strengthen my programming fundamentals.
+
+Explore new technologies and participate in hackathons.
+
+Prepare for software development internships.
+
+Connect With Me
+
+GitHub: Aanya-akf
+
+LinkedIn: www.linkedin.com/in/aanya-gupta-675649438
