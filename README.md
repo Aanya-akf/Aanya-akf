@@ -1,4 +1,4 @@
-Hi, I'm Aanya Gupta!
+Hi, I'm Aanya Gupta 
 
 🎓 First-year Computer Science Engineering student
 💻 Learning Python, C++ and software development
